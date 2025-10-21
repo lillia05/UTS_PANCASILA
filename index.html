@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gotong Hijau - Gerakan Gotong Royong Digital untuk Lingkungan Berkelanjutan</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-leaf"></i>
+                    <span>Gotong Hijau</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#activities" class="nav-link">Kegiatan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#education" class="nav-link">Edukasi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#participation" class="nav-link">Partisipasi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#leaderboard" class="nav-link">Poin</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <img src="download.jpeg" alt="Gotong Hijau Background" class="hero-bg-image">
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Gotong Hijau</h1>
+                <p class="hero-subtitle">Gerakan Gotong Royong Digital untuk Lingkungan Berkelanjutan</p>
+                <p class="hero-description">
+                    Bergabunglah dengan gerakan gotong royong modern untuk menjaga kelestarian lingkungan 
+                    berdasarkan nilai-nilai Pancasila. Bersama-sama kita wujudkan Indonesia yang hijau dan berkelanjutan.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#activities" class="btn btn-primary">Mulai Berpartisipasi</a>
+                    <a href="#education" class="btn btn-secondary">Pelajari Lebih Lanjut</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-illustration">
+                    <img src="download.jpeg" alt="Gotong Hijau Illustration" class="hero-main-image" style="border-radius: 50%; width: 500px; height: 500px; object-fit: cover;">
+                    <div class="floating-elements">
+                        <div class="floating-icon icon-1"><i class="fas fa-seedling"></i></div>
+                        <div class="floating-icon icon-2"><i class="fas fa-users"></i></div>
+                        <div class="floating-icon icon-3"><i class="fas fa-recycle"></i></div>
+                        <div class="floating-icon icon-4"><i class="fas fa-leaf"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pancasila Values Section -->
+    <section class="pancasila-values">
+        <div class="container">
+            <h2 class="section-title">Nilai-Nilai Pancasila dalam Pelestarian Lingkungan</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon-large">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Ketuhanan Yang Maha Esa</h3>
+                    <p>Alam adalah ciptaan Tuhan, menjaga kelestariannya merupakan bentuk rasa syukur dan ibadah.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon-large">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Kemanusiaan yang Adil dan Beradab</h3>
+                    <p>Memperlakukan lingkungan dengan adil dan beradab, tidak merusak atau mengeksploitasi secara berlebihan.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon-large">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Persatuan Indonesia</h3>
+                    <p>Bersatu dan bergotong royong menjaga bumi tanpa memandang perbedaan.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon-large">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan</h3>
+                    <p>Partisipasi dan kebijaksanaan kolektif dalam menentukan kebijakan lingkungan.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon-large">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>Keadilan Sosial bagi Seluruh Rakyat Indonesia</h3>
+                    <p>Setiap warga negara berhak hidup di lingkungan yang sehat, bersih, dan lestari.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities" class="activities">
+        <div class="container">
+            <h2 class="section-title">Kegiatan Lingkungan Terdekat</h2>
+            <div class="activities-filter">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="planting">Penanaman</button>
+                <button class="filter-btn" data-filter="cleaning">Pembersihan</button>
+                <button class="filter-btn" data-filter="recycling">Daur Ulang</button>
+            </div>
+            <div class="activities-grid" id="activitiesGrid">
+                <!-- Activities will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-title">Galeri Kegiatan Gotong Hijau</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="mangrove.jpeg" alt="Penanaman Pohon" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Penanaman Pohon Mangrove</h3>
+                        <p>Pantai Labuhan Jukung, Krui</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="sungai.jpg" alt="Bersih-bersih Sungai" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Bersih-bersih Sungai Kuripan</h3>
+                        <p>Way Halim</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="daurulang.jpg" alt="Workshop Daur Ulang" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Workshop Daur Ulang</h3>
+                        <p>Taman Untung Suropati</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="kampung.jpg" alt="Gotong Royong" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Gotong Royong Kampung</h3>
+                        <p>Kelurahan Jagabaya</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="sosialisasi.jpg" alt="Edukasi Anak" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Edukasi Lingkungan</h3>
+                        <p>SD Negeri 01 Bandar Lampung</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="pohonbuah.jpeg" alt="Penanaman Buah" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Penanaman Pohon Buah</h3>
+                        <p>Kampung  Baru</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Edukasi Lingkungan & Pancasila</h2>
+            <div class="education-content">
+                <div class="education-tabs">
+                    <button class="tab-btn active" data-tab="tips">Tips Lingkungan</button>
+                    <button class="tab-btn" data-tab="pancasila">Nilai Pancasila</button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-panel active" id="tips">
+                        <div class="tips-grid">
+                            <div class="tip-card">
+                                <div class="tip-image">
+                                    <img src="daurulang.jpg" alt="Daur Ulang Sampah">
+                                </div>
+                                <i class="fas fa-recycle"></i>
+                                <h3>Daur Ulang Sampah</h3>
+                                <p>Pisahkan sampah organik dan anorganik untuk memudahkan proses daur ulang.</p>
+                            </div>
+                            <div class="tip-card">
+                                <div class="tip-image">
+                                    <img src="pohonbuah.jpeg" alt="Menanam Pohon">
+                                </div>
+                                <i class="fas fa-seedling"></i>
+                                <h3>Menanam Pohon</h3>
+                                <p>Tanam minimal satu pohon setiap tahun untuk mengurangi emisi karbon.</p>
+                            </div>
+                            <div class="tip-card">
+                                <div class="tip-image">
+                                    <img src="hijau.jpg" alt="Transportasi Hijau">
+                                </div>
+                                <i class="fas fa-bicycle"></i>
+                                <h3>Transportasi Hijau</h3>
+                                <p>Gunakan sepeda atau transportasi umum untuk mengurangi polusi udara.</p>
+                            </div>
+                            <div class="tip-card">
+                                <div class="tip-image">
+                                    <img src="hemat.jpg" alt="Hemat Air">
+                                </div>
+                                <i class="fas fa-tint"></i>
+                                <h3>Hemat Air</h3>
+                                <p>Gunakan air secara bijak dan hindari pemborosan dalam kehidupan sehari-hari.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="pancasila">
+                        <div class="pancasila-education">
+                            <div class="pancasila-item">
+                                <div class="pancasila-number">1</div>
+                                <div class="pancasila-content">
+                                    <h3>Ketuhanan Yang Maha Esa</h3>
+                                    <p>Menjaga alam adalah bentuk ibadah dan rasa syukur kepada Tuhan. Setiap tindakan kita terhadap lingkungan mencerminkan hubungan kita dengan Sang Pencipta.</p>
+                                </div>
+                            </div>
+                            <div class="pancasila-item">
+                                <div class="pancasila-number">2</div>
+                                <div class="pancasila-content">
+                                    <h3>Kemanusiaan yang Adil dan Beradab</h3>
+                                    <p>Memperlakukan lingkungan dengan adil berarti tidak merusak untuk kepentingan pribadi. Beradab berarti menghormati hak alam untuk tetap lestari.</p>
+                                </div>
+                            </div>
+                            <div class="pancasila-item">
+                                <div class="pancasila-number">3</div>
+                                <div class="pancasila-content">
+                                    <h3>Persatuan Indonesia</h3>
+                                    <p>Bersatu menjaga lingkungan tanpa memandang suku, agama, atau status sosial. Gotong royong dalam pelestarian alam adalah wujud persatuan bangsa.</p>
+                                </div>
+                            </div>
+                            <div class="pancasila-item">
+                                <div class="pancasila-number">4</div>
+                                <div class="pancasila-content">
+                                    <h3>Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan</h3>
+                                    <p>Keputusan tentang lingkungan harus melibatkan seluruh masyarakat melalui musyawarah yang bijaksana dan demokratis.</p>
+                                </div>
+                            </div>
+                            <div class="pancasila-item">
+                                <div class="pancasila-number">5</div>
+                                <div class="pancasila-content">
+                                    <h3>Keadilan Sosial bagi Seluruh Rakyat Indonesia</h3>
+                                    <p>Setiap orang berhak hidup di lingkungan yang sehat dan bersih. Tidak ada yang boleh merusak lingkungan untuk kepentingan pribadi.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Participation Section -->
+    <section id="participation" class="participation">
+        <div class="container">
+            <h2 class="section-title">Bergabung dengan Gerakan</h2>
+            <div class="participation-content">
+                <div class="participation-info">
+                    <h3>Mari Berpartisipasi dalam Gotong Hijau!</h3>
+                    <p>Daftarkan diri Anda untuk berpartisipasi dalam kegiatan pelestarian lingkungan dan dapatkan poin untuk setiap aksi yang Anda lakukan.</p>
+                    <div class="benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Kontribusi nyata untuk lingkungan</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Menerapkan nilai-nilai Pancasila</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Bergabung dengan komunitas peduli lingkungan</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Mendapatkan poin dan penghargaan</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="participation-form">
+                    <form id="participationForm">
+                        <h3>Form Partisipasi</h3>
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">No. Telepon</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="location">Lokasi</label>
+                            <input type="text" id="location" name="location" placeholder="Kota/Kabupaten" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="interest">Minat Kegiatan</label>
+                            <select id="interest" name="interest" required>
+                                <option value="">Pilih minat Anda</option>
+                                <option value="planting">Penanaman Pohon</option>
+                                <option value="cleaning">Pembersihan Lingkungan</option>
+                                <option value="recycling">Daur Ulang</option>
+                                <option value="education">Edukasi Lingkungan</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Daftar Sekarang</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leaderboard Section -->
+    <section id="leaderboard" class="leaderboard">
+        <div class="container">
+            <h2 class="section-title">Poin & Penghargaan</h2>
+            <div class="leaderboard-content">
+                <div class="points-system">
+                    <h3>Sistem Poin Gotong Hijau</h3>
+                    <div class="points-grid">
+                        <div class="point-item">
+                            <i class="fas fa-seedling"></i>
+                            <span>Menanam 1 pohon = 50 poin</span>
+                        </div>
+                        <div class="point-item">
+                            <i class="fas fa-broom"></i>
+                            <span>Bersih-bersih lingkungan = 30 poin</span>
+                        </div>
+                        <div class="point-item">
+                            <i class="fas fa-recycle"></i>
+                            <span>Daur ulang sampah = 20 poin</span>
+                        </div>
+                        <div class="point-item">
+                            <i class="fas fa-users"></i>
+                            <span>Mengajak teman = 10 poin</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="leaderboard-table">
+                    <h3>Peringkat Teratas</h3>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Peringkat</th>
+                                    <th>Nama</th>
+                                    <th>Lokasi</th>
+                                    <th>Poin</th>
+                                </tr>
+                            </thead>
+                            <tbody id="leaderboardTable">
+                                <!-- Leaderboard data will be loaded dynamically -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-leaf"></i>
+                        <span>Gotong Hijau</span>
+                    </div>
+                    <p>Gerakan gotong royong digital untuk lingkungan berkelanjutan berdasarkan nilai-nilai Pancasila.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#activities">Kegiatan</a></li>
+                        <li><a href="#education">Edukasi</a></li>
+                        <li><a href="#participation">Partisipasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <p><i class="fas fa-envelope"></i> info@gotonghijau.id</p>
+                    <p><i class="fas fa-phone"></i> +62 123 456 7890</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Gotong Hijau. Dibuat dengan ❤️ untuk Indonesia yang lebih hijau.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

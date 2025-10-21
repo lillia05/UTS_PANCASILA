@@ -1,0 +1,49 @@
+# Placeholder untuk Gambar Gotong Hijau
+
+File ini adalah placeholder untuk semua gambar yang diperlukan dalam website Gotong Hijau.
+
+## Gambar yang Diperlukan:
+
+### Hero Section
+- hero-bg.jpg (Background hero section)
+- hero-illustration.png (Ilustrasi utama)
+
+### Pancasila Values (5 gambar)
+- pancasila-1.jpg (Ketuhanan Yang Maha Esa)
+- pancasila-2.jpg (Kemanusiaan yang Adil dan Beradab)
+- pancasila-3.jpg (Persatuan Indonesia)
+- pancasila-4.jpg (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan)
+- pancasila-5.jpg (Keadilan Sosial bagi Seluruh Rakyat Indonesia)
+
+### Activities (6 gambar)
+- activity-1.jpg (Penanaman Pohon Mangrove)
+- activity-2.jpg (Bersih-bersih Sungai Ciliwung)
+- activity-3.jpg (Workshop Daur Ulang Sampah)
+- activity-4.jpg (Penanaman Pohon Buah)
+- activity-5.jpg (Gotong Royong Bersih Kampung)
+- activity-6.jpg (Edukasi Lingkungan untuk Anak)
+
+### Gallery (6 gambar)
+- gallery-1.jpg (Galeri Penanaman Pohon Mangrove)
+- gallery-2.jpg (Galeri Bersih-bersih Sungai)
+- gallery-3.jpg (Galeri Workshop Daur Ulang)
+- gallery-4.jpg (Galeri Gotong Royong Kampung)
+- gallery-5.jpg (Galeri Edukasi Anak)
+- gallery-6.jpg (Galeri Penanaman Pohon Buah)
+
+### Tips Edukasi (4 gambar)
+- tip-recycle.jpg (Tips Daur Ulang)
+- tip-planting.jpg (Tips Menanam Pohon)
+- tip-transport.jpg (Tips Transportasi Hijau)
+- tip-water.jpg (Tips Hemat Air)
+
+### Video Thumbnails (3 gambar)
+- video-1.jpg (Video "Menanam untuk Indonesia Bersatu")
+- video-2.jpg (Video "Kemanusiaan Beradab Dimulai dari Menjaga Alam")
+- video-3.jpg (Video "Adil bagi Alam, Adil bagi Manusia")
+
+## Total: 25 gambar
+
+Silakan ganti file ini dengan gambar-gambar yang sesuai dengan tema lingkungan dan nilai-nilai Pancasila.
+
+Website sudah siap dan akan menampilkan gambar-gambar ini dengan efek hover dan animasi yang menarik!
