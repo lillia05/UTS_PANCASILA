@@ -31,7 +31,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 const activitiesData = [
     {
         id: 1,
-        title: "Penanaman Pohon Mangrove",
+        title: "Gerakan Gotong Royong Penanaman Pohon Mangrove",
         location: "Pantai Labuhan Jukung, Krui",
         date: "15 Desember 2025",
         participants: 25,
@@ -54,7 +54,7 @@ const activitiesData = [
     {
         id: 3,
         title: "Workshop Daur Ulang Sampah",
-        location: "Taman Untung Suropati, Bandar Lampung",
+        location: "Untung Suropati, Bandar Lampung",
         date: "22 Desember 2025",
         participants: 30,
         description: "Pelatihan membuat kerajinan dari sampah plastik dan kertas untuk mengurangi limbah.",
@@ -64,7 +64,7 @@ const activitiesData = [
     },
     {
         id: 4,
-        title: "Penanaman Pohon Buah",
+        title: "Gerakan Penanaman Pohon Bua Bersama",
         location: "Kampung Baru, Bandar Lampung",
         date: "25 Desember 2025",
         participants: 20,
@@ -76,7 +76,7 @@ const activitiesData = [
     {
         id: 5,
         title: "Gotong Royong Bersih Kampung",
-        location: "Kelurahan Jabagabaya, Bandar Lampung",
+        location: "Jabagabaya, Bandar Lampung",
         date: "28 Desember 2025",
         participants: 50,
         description: "Kerja bakti membersihkan lingkungan kampung dan mengelola sampah organik menjadi kompos.",
@@ -147,7 +147,7 @@ function displayActivities(filter) {
     }
 
     activitiesGrid.innerHTML = filteredActivities.map(activity => `
-        <div class="activity-card">
+        <div class="activity-card" onclick="window.location.href='${getDetailLink(activity.id)}'" style="cursor: pointer;">
             <div class="activity-image">
                 <img src="${activity.image}" alt="${activity.title}" class="activity-bg-image">
                 <div class="activity-overlay">
@@ -168,12 +168,30 @@ function displayActivities(filter) {
                         ${activity.participants} peserta
                     </span>
                 </div>
-                <button class="join-btn" onclick="joinActivity(${activity.id})">
-                    <i class="fas fa-plus"></i> Bergabung
-                </button>
+                <div class="activity-buttons" onclick="event.stopPropagation()">
+                    <button class="join-btn" onclick="joinActivity(${activity.id})">
+                        <i class="fas fa-plus"></i> Bergabung
+                    </button>
+                    <a href="${getDetailLink(activity.id)}" class="detail-btn">
+                        <i class="fas fa-info-circle"></i> Detail
+                    </a>
+                </div>
             </div>
         </div>
     `).join('');
+}
+
+// Get Detail Link Function
+function getDetailLink(activityId) {
+    const detailLinks = {
+        1: 'mangrove.html',
+        2: 'sungai.html',
+        3: '#', // Workshop Daur Ulang - belum ada halaman detail
+        4: '#', // Penanaman Pohon Buah - belum ada halaman detail
+        5: '#', // Gotong Royong Kampung - belum ada halaman detail
+        6: '#'  // Edukasi Anak - belum ada halaman detail
+    };
+    return detailLinks[activityId] || '#';
 }
 
 // Join Activity Function

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Detail Kegiatan - Bersih-bersih Sungai Way Kuripan</title>
+	<link rel="stylesheet" href="styles.css">
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+		.detail-hero {
+			background: linear-gradient(135deg, #2d5016, #4a7c59);
+			color: white;
+			padding: 140px 0 60px;
+			text-align: center;
+		}
+		.detail-content {
+			padding: 40px 0 80px;
+		}
+		.detail-grid {
+			display: grid;
+			grid-template-columns: 1.2fr 1fr;
+			gap: 2rem;
+		}
+		.detail-card {
+			background: white;
+			border-radius: 16px;
+			overflow: hidden;
+			box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+		}
+		.detail-card img {
+			width: 100%;
+			height: 340px;
+			object-fit: cover;
+		}
+		.detail-body {
+			padding: 1.5rem;
+		}
+		.meta-list {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+			gap: 1rem;
+			margin: 1rem 0 1.5rem;
+		}
+		.meta-item {
+			display: flex;
+			align-items: center;
+			gap: .6rem;
+			background: #f8f9fa;
+			padding: .75rem 1rem;
+			border-radius: 10px;
+		}
+		.back-link {
+			display: inline-flex;
+			align-items: center;
+			gap: .5rem;
+			text-decoration: none;
+			color: #4a7c59;
+			font-weight: 600;
+		}
+		.back-link:hover { color: #2d5016; }
+		.cta-row { display: flex; gap: .75rem; flex-wrap: wrap; }
+		@media (max-width: 900px) {
+			.detail-grid { grid-template-columns: 1fr; }
+			.detail-card img { height: 260px; }
+		}
+	</style>
+</head>
+<body>
+	<header class="header">
+		<nav class="navbar">
+			<div class="nav-container">
+				<div class="nav-logo">
+					<i class="fas fa-leaf"></i>
+					<span>Gotong Hijau</span>
+				</div>
+				<ul class="nav-menu">
+					<li class="nav-item"><a href="index.html#home" class="nav-link">Beranda</a></li>
+					<li class="nav-item"><a href="index.html#activities" class="nav-link">Kegiatan</a></li>
+					<li class="nav-item"><a href="index.html#education" class="nav-link">Edukasi</a></li>
+					<li class="nav-item"><a href="index.html#participation" class="nav-link">Partisipasi</a></li>
+				</ul>
+				<div class="hamburger">
+					<span class="bar"></span>
+					<span class="bar"></span>
+					<span class="bar"></span>
+				</div>
+			</div>
+		</nav>
+	</header>
+
+	<section class="detail-hero">
+		<div class="container">
+			<h1 class="section-title" style="color: #fff; margin-bottom: .5rem;">Bersih-bersih Sungai Way Kuripan</h1>
+			<p>Way Halim • 20 Desember 2025</p>
+		</div>
+	</section>
+
+	<section class="detail-content">
+		<div class="container">
+			<div class="detail-grid">
+				<div class="detail-card">
+					<img src="sungai.jpg" alt="Bersih-bersih Sungai">
+					<div class="detail-body">
+						<h3 style="color:#2d5016; margin-bottom:.5rem;">Deskripsi Kegiatan</h3>
+						<p style="color:#555; line-height:1.7;">
+							Kegiatan pembersihan sungai dari sampah plastik dan limbah untuk menjaga kebersihan air dan ekosistem sungai. 
+							Kegiatan ini melibatkan masyarakat setempat untuk membersihkan sungai dari sampah yang mengalir dari hulu.
+						</p>
+						<div class="meta-list">
+							<div class="meta-item"><i class="fas fa-calendar"></i><span>20 Desember 2025</span></div>
+							<div class="meta-item"><i class="fas fa-users"></i><span>Target 40 peserta</span></div>
+							<div class="meta-item"><i class="fas fa-map-marker-alt"></i><span>Way Halim</span></div>
+							<div class="meta-item"><i class="fas fa-broom"></i><span>Alat pembersih disediakan</span></div>
+						</div>
+						<h3 style="color:#2d5016; margin: 1rem 0 .5rem;">Apa yang perlu dibawa?</h3>
+						<ul style="margin-left: 1rem; color:#555; line-height:1.7;">
+							<li>Pakaian yang nyaman dan siap kotor</li>
+							<li>Sepatu boots atau sandal yang aman</li>
+							<li>Topi dan tabir surya</li>
+							<li>Botol minum isi ulang</li>
+						</ul>
+						<div class="cta-row" style="margin-top:1.25rem;">
+							<a href="index.html#participation" class="btn btn-primary"><i class="fas fa-plus"></i>&nbsp;Daftar Partisipasi</a>
+							<a href="index.html#activities" class="btn btn-secondary"><i class="fas fa-arrow-left"></i>&nbsp;Kembali ke Kegiatan</a>
+						</div>
+					</div>
+				</div>
+				<div class="detail-card">
+					<div class="detail-body">
+						<h3 style="color:#2d5016; margin-bottom:.75rem;">Manfaat Pembersihan Sungai</h3>
+						<ul style="color:#555; line-height:1.7; margin-left:1rem;">
+							<li>Mencegah banjir akibat sampah yang menyumbat</li>
+							<li>Menjaga kualitas air untuk kebutuhan masyarakat</li>
+							<li>Melindungi habitat ikan dan biota sungai</li>
+							<li>Mencegah penyebaran penyakit dari air kotor</li>
+						</ul>
+						<hr style="margin:1.25rem 0; border: none; border-top:1px solid #eee;">
+						<a href="index.html#activities" class="back-link"><i class="fas fa-chevron-left"></i><span>Kembali ke daftar kegiatan</span></a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer class="footer">
+		<div class="container">
+			<div class="footer-bottom">
+				<p>&copy; 2024 Gotong Hijau. Dibuat dengan ❤️ untuk Indonesia yang lebih hijau.</p>
+			</div>
+		</div>
+	</footer>
+
+	<script>
+		// Enable smooth scroll behavior and mobile menu toggle on this page
+		document.documentElement.style.scrollBehavior = 'smooth';
+		const hamburger = document.querySelector('.hamburger');
+		const navMenu = document.querySelector('.nav-menu');
+		if (hamburger && navMenu) {
+			hamburger.addEventListener('click', () => {
+				hamburger.classList.toggle('active');
+				navMenu.classList.toggle('active');
+			});
+		}
+	</script>
+</body>
+</html>

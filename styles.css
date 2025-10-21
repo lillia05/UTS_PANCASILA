@@ -400,11 +400,15 @@ body {
     border-radius: 15px;
     overflow: hidden;
     box-shadow: 0 5px 20px rgba(0,0,0,0.1);
-    transition: transform 0.3s ease;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 2px solid transparent;
 }
 
 .activity-card:hover {
     transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    border-color: #4a7c59;
 }
 
 .activity-image {
@@ -482,20 +486,61 @@ body {
     gap: 0.5rem;
 }
 
+.activity-buttons {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    position: relative;
+    z-index: 10;
+}
+
 .join-btn {
-    width: 100%;
-    padding: 10px;
+    flex: 1;
+    padding: 10px 12px;
     background: #4a7c59;
     color: white;
     border: none;
     border-radius: 8px;
     cursor: pointer;
     font-weight: 500;
-    transition: background 0.3s ease;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 40px;
 }
 
 .join-btn:hover {
     background: #2d5016;
+    transform: translateY(-1px);
+}
+
+.detail-btn {
+    flex: 1;
+    padding: 10px 12px;
+    background: transparent;
+    color: #4a7c59;
+    border: 2px solid #4a7c59;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 40px;
+}
+
+.detail-btn:hover {
+    background: #4a7c59;
+    color: white;
+    transform: translateY(-1px);
 }
 
 /* Gallery Section */
@@ -1071,6 +1116,16 @@ tr:hover {
         flex-direction: column;
         text-align: center;
     }
+    
+    .activity-buttons {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    .join-btn, .detail-btn {
+        width: 100%;
+        justify-content: center;
+    }
 }
 
 @media (max-width: 480px) {
@@ -1094,5 +1149,49 @@ tr:hover {
     .btn {
         width: 100%;
         text-align: center;
+    }
+    
+    .activity-buttons {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    .join-btn, .detail-btn {
+        width: 100%;
+        justify-content: center;
+        font-size: 0.85rem;
+        padding: 8px 10px;
+    }
+    
+    .activities-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .activity-card {
+        margin: 0 auto;
+        max-width: 100%;
+    }
+    
+    .activity-content {
+        padding: 1rem;
+    }
+    
+    .activity-title {
+        font-size: 1.1rem;
+    }
+    
+    .activity-description {
+        font-size: 0.9rem;
+    }
+    
+    .activity-meta {
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: flex-start;
+    }
+    
+    .activity-date, .activity-participants {
+        font-size: 0.85rem;
     }
 }
